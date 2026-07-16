@@ -34,16 +34,37 @@ A task management application built with Django that enables users to create, up
 ## Project Structure
 
 ```
-todo_project/
+TODOCBV/
 │
-├── todo/
-├── templates/
-├── static/
-├── db.sqlite3
-├── manage.py
-└── requirements.txt
+├── todo_project/
+│   ├── todo/
+│   │   ├── migrations/
+│   │   ├── templates/
+│   │   │   └── todo/
+│   │   │       ├── login.html
+│   │   │       ├── todo_confirm_delete.html
+│   │   │       ├── todo_form.html
+│   │   │       └── todo_list.html
+│   │   ├── __init__.py
+│   │   ├── admin.py
+│   │   ├── apps.py
+│   │   ├── models.py
+│   │   ├── tests.py
+│   │   ├── urls.py
+│   │   └── views.py
+│   │
+│   ├── todo_project/
+│   │   ├── __init__.py
+│   │   ├── asgi.py
+│   │   ├── settings.py
+│   │   ├── urls.py
+│   │   └── wsgi.py
+│   │
+│   ├── db.sqlite3
+│   └── manage.py
+│
+└── README.md
 ```
-
 ---
 
 ## What I Learned
